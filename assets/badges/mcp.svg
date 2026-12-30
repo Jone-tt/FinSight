@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="123" height="22" viewBox="0 0 123 22" role="img" aria-label="MCP: Python SDK">
+  <title>MCP: Python SDK</title>
+  <clipPath id="frame"><rect width="123" height="22" rx="4"/></clipPath>
+  <g clip-path="url(#frame)">
+    <rect width="42" height="22" fill="#414B52"/>
+    <rect x="42" width="81" height="22" fill="#6053AB"/>
+  </g>
+  <g fill="white" font-family="Verdana, DejaVu Sans, sans-serif" font-size="11" text-anchor="middle">
+    <text x="21" y="15">MCP</text>
+    <text x="82.5" y="15">Python SDK</text>
+  </g>
+</svg>
